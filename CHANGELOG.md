@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.0.1] - 2025-12-24
+
+### Added
+
+- SciSpace AI peer review analysis (review_scispace/)
+  - `meta_review.md`: Synthesized reviewer consensus and recommendations
+  - `novelty_report.md`: Novelty assessment against existing literature
+  - Individual reviewer reports with detailed critiques
+  - Literature search data and insights on JWST solutions and alternative cosmologies
+
+---
+
 ## [1.0.0] - 2025-12-24
 
 ### Added

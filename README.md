@@ -66,6 +66,12 @@ proper-space-kinematics/
 │   ├── psk_revision_action_plan.md
 │   ├── psk_cmb_roadmap.md
 │   └── psk_related_work.md
+├── review_scispace/               # SciSpace AI peer review analysis
+│   ├── meta_review.md             # Key: Synthesized reviewer consensus
+│   ├── novelty_report.md          # Key: Novelty assessment and positioning
+│   ├── reviewer_*_report.md       # Individual reviewer reports
+│   ├── insights_*.md              # Literature insights
+│   └── *.csv                      # Literature search data
 └── README.md
 ```
 
