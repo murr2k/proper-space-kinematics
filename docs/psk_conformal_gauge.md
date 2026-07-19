@@ -256,13 +256,76 @@ dynamics into the scalar density sector rather than the metric. Consequences:
   *conformal* (equal spatial factors), so PSK's unimodular map is a genuine
   structural choice distinct from both Weyl and textbook Dicke. **[reframing]**
 - The natural formal neighbor is therefore **unimodular gravity** (fixed `det g`,
-  the conformal/volume mode frozen), not conformal gravity. **[conjecture]** —
-  flagged honestly: the dedicated research pass returned *no verified results* on
-  unimodular gravity, York's conformal decomposition, or how freezing the volume
-  mode bears on `Λ`. That thread is *unresearched here*, not confirmed. It is the
-  single most promising follow-up: if PSK's unimodularity is the volume-mode
-  freezing of unimodular gravity, that is a precise, literature-anchored home for
-  "space densifies but volume is preserved," and possibly for why PSK dissolves `Λ`.
+  the conformal/volume mode frozen), not conformal gravity. A targeted, verified
+  research pass (2026-07-19) confirmed this is a live, literature-anchored
+  connection; it is developed below as a forward research direction.
+
+### 5.1 A new avenue of investigation (post-v43): PSK as a unimodular theory
+
+> **Preserving the record.** The v43 treatise (`treatise/PSK_Treatise_v43_4.md`)
+> is the historical framework of PSK and is left unchanged. What follows is a *new
+> avenue opened after v43*, from this positioning work and a verified literature
+> pass (25 confirmed sub-claims, 0 refuted). It is a direction for future
+> development, not a retroactive part of PSK's history. Tags: **[external]**
+> verified literature, **[reframing]** PSK reading, **[open]** load-bearing
+> unresolved question.
+
+**The formal home is real. [external]** Fixing the metric determinant — PSK's
+`g_tt·g_rr = −1`, `√|g| = r²sinθ` — is precisely the defining condition of
+unimodular gravity. Verified consequences:
+
+- It reduces Einstein's equations to their **trace-free** part, and the
+  cosmological constant `Λ` becomes an **integration constant** of the equations of
+  motion, not a Lagrangian coupling (Unruh 1989; Ellis et al. 2011). The trace-free
+  equations are blind to `T_μν → T_μν + ρ_vac g_μν`, so a **constant vacuum energy
+  does not gravitate** — dissolving the QFT-vacuum-vs-observed-`Λ` *discrepancy*,
+  though not fixing the observed *value* of `Λ`.
+- The symmetry group drops from full diffeomorphisms to **volume-preserving
+  (transverse) diffeomorphisms**, `∇_μ ξ^μ = 0` (Carballo-Rubio et al. 2022).
+- Classically, unimodular gravity is **equivalent to GR** with `Λ` an integration
+  constant; FLRW backgrounds and cosmological perturbations coincide (Basak et al.
+  2016), so it is observationally GR-like (modulo energy-conservation caveats).
+
+**Why it matters for PSK. [reframing]**
+
+1. It converts PSK's "dissolves the need for `Λ`" from slogan to **mechanism**: if
+   PSK's map is genuinely unimodular, constant vacuum energy should not gravitate in
+   it either, and any residual `Λ` is a boundary/integration constant. Honest rider:
+   the observed *value* remains unexplained.
+2. **York's decomposition is the deepest resonance.** In GR's own initial-value
+   formulation (York 1972; Cook 2000), the two physical graviton degrees of freedom
+   are the conformally-invariant **shape** of the 3-geometry, while the overall
+   scale/volume mode (the conformal factor) is **not** freely specifiable — it is
+   fixed by the Hamiltonian constraint — and the trace of the extrinsic curvature
+   (mean curvature) plays the role of **time** (York time / CMC slicing). PSK says
+   almost exactly this: densification (the scale/volume mode) *is* time, and physics
+   lives in the gradient/shape (the wake). "Densification = the scale/time mode,
+   wake = the physical shape" is the same division of labor York found inside GR.
+3. **The preferred-foliation cost, reframed.** Unimodular gravity's price — in
+   Unruh's own words its "key weakness" — is a nondynamical background volume
+   element, which ties the fixed volume form to a preferred foliation. That is
+   exactly PSK's most-criticized feature (the absolute densification "now," §6). So
+   PSK's foliation is not a unique embarrassment; it is the **generic cost** of the
+   volume-fixing that buys the `Λ`-as-integration-constant result. PSK pays openly a
+   price the unimodular program pays openly.
+
+**The load-bearing open question. [open]** The literature cannot close this, and it
+is PSK's to settle: does "space densifies while proper volume is preserved"
+*reproduce* GR's result that the volume/scale mode is constraint-fixed and
+non-propagating — making PSK a genuine reformulation of GR — or does it *promote*
+the volume/trace mode into a real physical degree of freedom, making PSK a distinct
+theory? This decides whether PSK is "GR in unusual coordinates" or new physics, and
+it is the sharpest technical question this whole exercise surfaces.
+
+**Closest existing formalism, flagged. [open]** Shape dynamics (Barbour, Gomes &
+Koslowski) — local spatial scale/volume as *pure gauge*, physics in the
+conformally-invariant shape — is the nearest analogue to "densifying space at
+constant proper volume," and it trades GR's refoliation freedom for local
+scale-freedom via York time. The 2026-07-19 pass did not return a standalone
+verified account of the shape-dynamics duality (it surfaced only inside the York
+evidence), so it is named as a lead, not cited as settled. Weyl-transverse gravity
+(WTDiff), which removes the fixed background volume via an added local Weyl
+symmetry, is the other thread worth a dedicated pass.
 
 ---
 
@@ -288,7 +351,9 @@ dynamics into the scalar density sector rather than the metric. Consequences:
   one-way arrow (treatise:458-462; `psk_entropic_action.md` §5.2). This is *un-Weyl
   and un-Dicke*: both were built to be generally covariant. PSK trades manifest
   covariance for a substantival densification time. Defensible, but it is the first
-  thing a relativist referee circles.
+  thing a relativist referee circles — though §5.1 reframes it as the *generic*
+  price of volume-fixing (Unruh's "key weakness" of unimodular gravity), a shared
+  cost rather than a liability unique to PSK.
 - **The "is it observable?" charge is answered, not dissolved.** PSK's reply — the
   gradient is curvature, matter breaks the gauge — is sound, but it means PSK's new
   content lives *entirely* in the gradient sector and in whatever matter-referenced
@@ -306,23 +371,26 @@ dynamics into the scalar density sector rather than the metric. Consequences:
 claim it never really had (GR-equivalence), and it *buys* PSK a rigorous account of
 why uniform densification is unobservable (gauge), why the wake is not (curvature),
 and what plays the role of the outside reference (matter's proper volume). The most
-valuable open move is to test whether PSK's unimodular map is literally the
-volume-mode structure of unimodular gravity (§5).
+valuable open move is now sharpened (§5.1): decide whether PSK's densification
+reproduces GR's constraint-fixed volume mode (a reformulation of GR) or promotes it
+to a genuine physical degree of freedom (a distinct theory).
 
 ---
 
 ## 7. Provenance
 
-The Dicke/Weyl/frame/relational facts in §1–§2 come from a dedicated,
-adversarially-verified web-research pass (21 confirmed sub-claims, 4 refuted and
-excluded; the unimodular/York angle returned nothing and is flagged as
-unresearched). The mapping onto PSK (§3), the gauge/physical split and the
-matter-as-unscaled-reference reading (§4), the unimodular-not-conformal point (§5),
-and the ledger (§6) are this note's interpretive contribution on top of the
+The Dicke/Weyl/frame/relational facts in §1–§2 come from a first
+adversarially-verified web-research pass (2026-07-18; 21 confirmed sub-claims, 4
+refuted). The unimodular / York / cosmological-constant material in §5.1 comes from
+a second, targeted pass (2026-07-19; 25 confirmed sub-claims, 0 refuted). The
+mapping onto PSK (§3), the gauge/physical split and matter-as-unscaled-reference
+reading (§4), the unimodular-not-conformal point (§5), the new post-v43 avenue
+(§5.1), and the ledger (§6) are this note's interpretive contribution on top of the
 existing PSK corpus. The postulate, metric map, wake, GR-equivalence, and
 volume-preservation are Kopit's, per the cited development documents and the v43
-treatise. This note is interpretation and positioning, offered as a catalyst; it
-is not a claim of completed results, and it is not peer reviewed.
+treatise, which is the historical record and is left unchanged. This note is
+interpretation and positioning, offered as a catalyst; it is not a claim of
+completed results, and it is not peer reviewed.
 
 ---
 
@@ -364,3 +432,26 @@ is not a claim of completed results, and it is not peer reviewed.
 15. De Vicente, J. (2024). "Universe Expanding vs Non-Expanding Interpretation of
     the FLRW Metric." Preprints. DOI:10.20944/preprints202410.2031.v1. *(already in
     `psk_related_work.md` §3; the expansion-as-coordinate-choice thread.)*
+
+*Unimodular / volume-preserving gravity (§5.1):*
+
+16. Unruh, W. G. (1989). "A unimodular theory of canonical quantum gravity." *Phys.
+    Rev. D* **40**, 1048. DOI:10.1103/PhysRevD.40.1048. *(Λ as integration constant;
+    the "nondynamical background volume element" cost.)*
+17. Ellis, G. F. R., van Elst, H., Murugan, J. & Uzan, J.-P. (2011). "On the
+    trace-free Einstein equations as a viable alternative to general relativity."
+    *Class. Quantum Grav.* **28**, 225007. arXiv:1008.1196.
+18. York, J. W. (1972). "Role of Conformal Three-Geometry in the Dynamics of
+    Gravitation." *Phys. Rev. Lett.* **28**, 1082. DOI:10.1103/PhysRevLett.28.1082.
+19. Cook, G. B. (2000). "Initial Data for Numerical Relativity." *Living Rev.
+    Relativity* **3**, 5. arXiv:gr-qc/0007085. *(the conformal factor is fixed by
+    the Hamiltonian constraint; mean curvature as time.)*
+20. Carballo-Rubio, R., Garay, L. J. & García-Moreno, G. (2022). "Unimodular gravity
+    versus general relativity: a status report." *Class. Quantum Grav.* **39**,
+    243001. arXiv:2207.08499.
+21. Basak, A., Fabre, O. & Shankaranarayanan, S. (2016). *Gen. Rel. Grav.* **48**,
+    123. arXiv:1511.01805. *(UG and GR cosmological background and perturbations
+    coincide.)*
+22. Álvarez, E. & Velasco-Aja, E. (2023). "A primer on unimodular gravity." *Phys.
+    Part. Nuclei* **54**, 908. DOI:10.1134/S1063779623050027. arXiv:2301.07641.
+    *(WTDiff; the contested claim of quantum Λ-protection.)*
