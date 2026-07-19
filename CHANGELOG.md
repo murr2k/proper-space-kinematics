@@ -6,6 +6,45 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.1.0] - 2026-07-19
+
+### Added
+
+- Interpretive analysis layer situating PSK against established physics, with
+  claims tagged *established* / *reframing* / *conjecture*:
+  - `docs/psk_entropic_action.md`: identifies the PSK potential as a relative
+    entropy, Φ = −c² ln(ρ/ρ∞), and derives the wake as the JKO/Fokker-Planck
+    gradient flow of the KL functional (closes the treatise's "wake adopted as
+    ansatz" open item). Positions PSK against Bianconi, *Gravity from Entropy*
+    (arXiv:2408.14391), via the unimodular / zero-metric-entropy observation.
+  - `docs/psk_conformal_gauge.md`: positions PSK in the Dicke (1957,
+    "Gravitation without a Principle of Equivalence") and Weyl (1918) variable-
+    units / gauge-invariance lineage. Uniform densification is a gauge rescaling
+    (unobservable from inside); matter's constant proper volume is the unscaled
+    reference that breaks the gauge and makes the wake gradient physical (it
+    reproduces the Schwarzschild connection). PSK's density-to-metric map is
+    unimodular (g_tt·g_rr = −1), not conformal. Backed by an adversarially
+    verified literature pass.
+  - `docs/psk_novelty_assessment.md`: honest audit of what in PSK is
+    non-derivative — two falsifiable bets (a universal radiometric age ceiling;
+    continuous mass-proportional neutrino emission) versus re-description of GR/
+    ΛCDM.
+  - `docs/psk_rotation_curve_derivation.md`: adversarial derivation attempt for
+    parameter-free flat rotation curves, with a structural no-go result (PSK's
+    additive convergence/divergence cannot produce the nonlinear 1/r acceleration
+    flat curves require).
+- `treatise/PSK_Treatise_v43_4.md`: PSK treatise, version 43.4.
+- `experiments/gaussian_sphere_experiment_plan.md`: Gaussian-sphere experiment
+  plan.
+
+### Changed
+
+- README: repository structure updated for the new docs, `treatise/`, and
+  `experiments/`; added a "Foundations & Interpretive Analysis" section and
+  refreshed development status.
+
+---
+
 ## [1.0.1] - 2025-12-24
 
 ### Added
