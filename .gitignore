@@ -1,0 +1,22 @@
+# Claude Code machine-local settings (per-machine, not shared)
+.claude/settings.local.json
+
+# Office/editor lock and temp files
+~$*
+*.tmp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# treatise/: keep the canonical Markdown (PSK_Treatise_v43_4.md); ignore the
+# binary/source variants and the saved-webpage copy of the Bianconi reference paper
+treatise/*.docx
+treatise/*.pdf
+treatise/*.html
+treatise/*.mhtml
+treatise/*.tex
+treatise/*.js
+treatise/*_files/
