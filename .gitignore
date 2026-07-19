@@ -20,3 +20,6 @@ treatise/*.mhtml
 treatise/*.tex
 treatise/*.js
 treatise/*_files/
+
+# Generated MATLAB figure exports (regenerate via the .m scripts)
+experiments/matlab/*.png
