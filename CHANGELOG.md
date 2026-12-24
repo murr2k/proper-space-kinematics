@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- `treatise/path_a/psk_path_a_abstract_introduction.md`: draft abstract and
+  introduction for the next treatise revision along "Path A" (PSK as a physical
+  reading of general relativity: density, flow and shear), reconciled against
+  v43.4. Includes a section on what v43.4 changes in the draft (constant-rate
+  expansion and its supernova-distance conflict, convergence vocabulary, the
+  existing density-to-metric map) and a list of follow-on edits for the rest of
+  the treatise. The v43.4 treatise itself is unchanged.
+
+---
+
 ## [1.1.0] - 2026-07-19
 
 ### Added
